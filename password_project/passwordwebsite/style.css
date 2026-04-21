@@ -1,0 +1,23 @@
+body {
+    background: linear-gradient(to right, #ba74eb, #acb6e5);
+    font-family: Arial;
+    text-align: center;
+}
+
+.box {
+    background:white(238, 0, 255);
+    padding: 30px;
+    margin: 100px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+input {
+    padding: 10px;
+    width: 80%;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
